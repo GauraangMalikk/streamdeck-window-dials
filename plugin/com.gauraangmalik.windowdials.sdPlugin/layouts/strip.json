@@ -1,0 +1,10 @@
+{
+  "$schema": "https://schemas.elgato.com/streamdeck/plugins/layout.json",
+  "id": "com.gauraangmalik.windowdials.strip",
+  "items": [
+    { "key": "title", "type": "text", "rect": [16, 10, 136, 24] },
+    { "key": "icon", "type": "pixmap", "rect": [14, 44, 40, 40] },
+    { "key": "app", "type": "text", "rect": [62, 44, 132, 22], "value": "Turn to pick", "font": { "size": 17, "weight": 600 }, "alignment": "left", "color": "#FFFFFF", "text-overflow": "ellipsis" },
+    { "key": "status", "type": "text", "rect": [62, 68, 132, 18], "value": "", "font": { "size": 13, "weight": 500 }, "alignment": "left", "color": "#9DA3AB", "text-overflow": "ellipsis" }
+  ]
+}

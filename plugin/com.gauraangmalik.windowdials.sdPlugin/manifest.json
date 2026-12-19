@@ -1,0 +1,55 @@
+{
+  "$schema": "https://schemas.elgato.com/streamdeck/plugins/manifest.json",
+  "UUID": "com.gauraangmalik.windowdials",
+  "Name": "Window Dials",
+  "Version": "1.0.0.0",
+  "Author": "Gauraang Malik",
+  "Description": "Stream Deck+ knobs for windows, tabs and apps: turn to pick, push to send a window to the other screen. Plus one key that copies or pastes. Uses Hammerspoon.",
+  "URL": "https://github.com/GauraangMalikk/streamdeck-window-dials",
+  "Category": "Window Dials",
+  "CategoryIcon": "imgs/category",
+  "Icon": "imgs/plugin",
+  "CodePath": "bin/plugin.js",
+  "Nodejs": { "Version": "20" },
+  "SDKVersion": 2,
+  "Software": { "MinimumVersion": "6.6" },
+  "OS": [{ "Platform": "mac", "MinimumVersion": "14" }],
+  "Actions": [
+    {
+      "UUID": "com.gauraangmalik.windowdials.window",
+      "Name": "Window",
+      "Tooltip": "Turn: pick a window (each comes to the front). Push: send it to the next screen. Hold the push or tap the screen: fill its screen, again: put it back.",
+      "Icon": "imgs/list-window",
+      "Controllers": ["Encoder"],
+      "Encoder": { "layout": "layouts/strip.json", "Icon": "imgs/window", "TriggerDescription": { "Rotate": "Pick a window", "Push": "Send to the next screen (hold: fill)", "Touch": "Fill the screen / put back" } },
+      "States": [{ "Image": "imgs/window" }]
+    },
+    {
+      "UUID": "com.gauraangmalik.windowdials.tabs",
+      "Name": "Tabs",
+      "Tooltip": "Turn: switch tabs at once, in any app (Safari and Chrome show the tab's title and site). Push: back to the tab you were on; again: flip back.",
+      "Icon": "imgs/list-tabs",
+      "Controllers": ["Encoder"],
+      "Encoder": { "layout": "layouts/strip.json", "Icon": "imgs/tabs", "TriggerDescription": { "Rotate": "Switch tabs", "Push": "Back to the last tab", "Touch": "Show the current tab" } },
+      "States": [{ "Image": "imgs/tabs" }]
+    },
+    {
+      "UUID": "com.gauraangmalik.windowdials.apps",
+      "Name": "Apps",
+      "Tooltip": "Turn: step through your open apps, like holding Command and pressing Tab. Push: switch to it. A push without turning goes back to the last app.",
+      "Icon": "imgs/list-apps",
+      "Controllers": ["Encoder"],
+      "Encoder": { "layout": "layouts/strip.json", "Icon": "imgs/apps", "TriggerDescription": { "Rotate": "Pick an app", "Push": "Switch to it", "Touch": "Switch to it" } },
+      "States": [{ "Image": "imgs/apps" }]
+    },
+    {
+      "UUID": "com.gauraangmalik.windowdials.copy",
+      "Name": "Copy / Paste",
+      "Tooltip": "Tap: copies when something new is selected, otherwise pastes (the key says which). Hold: always paste.",
+      "Icon": "imgs/list-copy",
+      "Controllers": ["Keypad"],
+      "SupportedInMultiActions": false,
+      "States": [{ "Image": "imgs/copy", "TitleAlignment": "bottom", "FontSize": 12 }]
+    }
+  ]
+}
