@@ -97,6 +97,14 @@ It removes the plugin, `window-dials.lua` and the line in your `init.lua` (keepi
 
 This runs the Stream Deck side against a stand-in for Hammerspoon that answers the same way: picks, fast spins, push, hold, tap, no answer, Apps and the Copy / Paste key (10 tests). If you have `lua` (`brew install lua`), it also tests the parts of `window-dials.lua` that don't need Hammerspoon: tab titles, AppleScript quoting, tokens and where a window lands (17 checks). Nothing on your screen is touched. GitHub Actions runs both on every push.
 
+## More from my desk
+
+- [mac-music-and-sound](https://github.com/GauraangMalikk/mac-music-and-sound): your AirPlay speaker and your Mac, playing as one
+- [streamdeck-nudges](https://github.com/GauraangMalikk/streamdeck-nudges): your Next Track key shows the song, until it’s time for water
+- [streamdeck-mac-brightness](https://github.com/GauraangMalikk/streamdeck-mac-brightness): your MacBook’s real backlight on a Stream Deck+ knob, down to off
+- [thrustmaster-app-shifter](https://github.com/GauraangMalikk/thrustmaster-app-shifter): each gear of a Thrustmaster shifter opens an app
+- [Capture120](https://github.com/GauraangMalikk/Capture120): play your console on your Mac: sharper, smoother, low lag
+
 ## License
 
 MIT.
